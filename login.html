@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تسجيل الدخول / إنشاء حساب</title>
+  <style>
+    body {
+      font-family: "Tahoma", sans-serif;
+      background-color: #f7f6fc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      width: 380px;
+      background: #fff;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #6a0dad;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+      text-align: right;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-size: 14px;
+      color: #333;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      outline: none;
+    }
+
+    input:focus {
+      border-color: #6a0dad;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 12px;
+      background-color: #6a0dad;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .btn:hover {
+      background-color: #580b99;
+    }
+
+    .toggle-link {
+      margin-top: 15px;
+      display: block;
+      color: #6a0dad;
+      cursor: pointer;
+      font-size: 14px;
+      text-decoration: underline;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- تسجيل الدخول -->
+    <div id="loginForm">
+      <h2>تسجيل الدخول</h2>
+      <div class="form-group">
+        <label>البريد الإلكتروني</label>
+        <input type="email" placeholder="ادخل بريدك">
+      </div>
+      <div class="form-group">
+        <label>كلمة المرور</label>
+        <input type="password" placeholder="ادخل كلمة المرور">
+      </div>
+      <button class="btn">دخول</button>
+      <span class="toggle-link" onclick="toggleForms()">ليس لديك حساب؟ أنشئ حساب جديد</span>
+    </div>
+
+    <!-- إنشاء حساب -->
+    <div id="signupForm" class="hidden">
+      <h2>إنشاء حساب جديد</h2>
+      <div class="form-group">
+        <label>الاسم الكامل</label>
+        <input type="text" placeholder="ادخل اسمك">
+      </div>
+      <div class="form-group">
+        <label>البريد الإلكتروني</label>
+        <input type="email" placeholder="ادخل بريدك">
+      </div>
+      <div class="form-group">
+        <label>كلمة المرور</label>
+        <input type="password" placeholder="ادخل كلمة المرور">
+      </div>
+      <div class="form-group">
+        <label>تأكيد كلمة المرور</label>
+        <input type="password" placeholder="اعد كتابة كلمة المرور">
+      </div>
+      <button class="btn">تسجيل</button>
+      <span class="toggle-link" onclick="toggleForms()">لديك حساب بالفعل؟ تسجيل دخول</span>
+    </div>
+  </div>
+
+  <script>
+    function toggleForms() {
+      document.getElementById("loginForm").classList.toggle("hidden");
+      document.getElementById("signupForm").classList.toggle("hidden");
+    }
+  </script>
+
+</body>
+</html>
